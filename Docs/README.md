@@ -6,6 +6,7 @@ The project is at the definition stage. [AGENTS.md](../AGENTS.md) defines how to
 
 | Document | Purpose |
 | --- | --- |
+| [Project README](../README.md) | Public overview of the bot, planned interactions, and implementation status. |
 | [Product definition](Design/Definition.md) | Group scope, bot interactions, privacy boundaries, and acceptance criteria. |
 | [Provider and hosting decision](Design/Providers.md) | Free-tier approach, alternatives, operating limits, and hosting. |
 | [Environment example](../.env.example) | Public placeholder for the required `BOT_MENTION` alias. |
