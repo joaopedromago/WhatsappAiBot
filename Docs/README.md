@@ -6,10 +6,10 @@ The project is at the definition stage. [AGENTS.md](../AGENTS.md) defines how to
 
 | Document | Purpose |
 | --- | --- |
-| [Project README](../README.md) | Public overview of the bot, planned interactions, and implementation status. |
-| [Product definition](Design/Definition.md) | Group scope, bot interactions, privacy boundaries, and acceptance criteria. |
-| [Provider and hosting decision](Design/Providers.md) | Free-tier approach, alternatives, operating limits, and hosting. |
-| [Environment example](../.env.example) | Public placeholder for the required `BOT_MENTION` alias. |
+| [Project README](../README.md) | Public overview, planned interactions, and architecture diagram. |
+| [Product definition](Design/Definition.md) | Group scope, bot interactions, model configuration, release workflow, and acceptance criteria. |
+| [Provider and hosting decision](Design/Providers.md) | OpenAI APIs and tools, costs, operating limits, and Oracle Always Free hosting. |
+| [Environment example](../.env.example) | Synthetic WhatsApp alias and fields for conversational and image model settings. |
 | [Backlog](TODOs.md) | Pending implementation and live validation. |
 | [Daily history](History/) | Completed changes and their verification. |
 | [$implementation](../.agents/skills/implementation/SKILL.md) | Making, verifying, and handing off a scoped change. |
